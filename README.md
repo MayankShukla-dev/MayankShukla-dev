@@ -141,10 +141,17 @@
 ## 📈 Contribution Activity & Commit Graph
 
 <p align="center">
+  <img src="https://ssr-contributions-svg.vercel.app/_/mayankshukla-dev?chart=3dbar&flatten=1&weeks=40&animation=wave&format=svg&dark=true" width="100%" alt="3D Contribution Graph"/>
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayankshukla-dev&theme=tokyonight" width="100%" alt="Contribution Profile Details"/>
 </p>
 
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mayankshukla-dev&theme=tokyonight&utcOffset=5.5" height="180" alt="Productive Time"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mayankshukla-dev&theme=tokyonight" height="180" alt="GitHub Stats Card"/>
+</p>
 
 ## 🏆 GitHub Trophies
 
