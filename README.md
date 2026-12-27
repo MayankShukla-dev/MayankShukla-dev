@@ -129,28 +129,6 @@
 </p>
 
 ---
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mayankshukla-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-
-## 📊 Contribution Activity Graph
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayankshukla-dev&theme=tokyonight" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
-## 🧩 Commit Graph
-<p align="center">
-  <img src="https://ghchart.rshah.org/40c463/mayankshukla-dev" width="100%" alt="Commit Graph"/>
-</p>
-
-
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
