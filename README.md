@@ -116,11 +116,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mayankshukla-dev&theme=tokyonight" height="180" alt="Top Languages by Commit"/>
 </p>
 
-### 📦 Public Repositories
 
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmayankshukla-dev&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&logo=github&color=blue" alt="Public Repositories"/>
-</p>
 
 ### ⭐ Stars Received
 
