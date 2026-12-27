@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Mayank Shukla</h1>
 <h3 align="center">Full Stack Developer | Aspiring AI Engineer</h3>
 
@@ -99,7 +98,7 @@
 ### ⭐ Stars Received
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mayankshukla-dev&show_icons=true&hide=commits,prs,issues,contribs&theme=tokyonight&hide_border=true" alt="GitHub Stars and Stats"/>
+  <img src="https://img.shields.io/github/stars/mayankshukla-dev?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=Total%20Stars&color=yellow" alt="Total GitHub Stars"/>
 </p>
 
 ---
@@ -107,7 +106,7 @@
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mayankshukla-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=mayankshukla-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -123,7 +122,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mayankshukla-dev&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=mayankshukla-dev&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10" alt="GitHub Trophies"/>
 </p>
 
 ---
