@@ -138,29 +138,9 @@
 
 ---
 
-## 📈 Contribution Activity & Commit Graph
+## 📈 Contribution Activity  Commit Graph
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayankshukla-dev&theme=tokyonight" width="100%" alt="Contribution Profile Details"/>
-</p>
 
-### 🗓️ Contributions (Year-wise)
-
-<details open>
-  <summary><b>2026</b></summary>
-  <br/>
-  <p align="center">
-    <img src="https://ssr-contributions-svg.vercel.app/_/mayankshukla-dev?chart=3dbar&flatten=1&format=svg&dark=true&year=2026" width="100%" alt="3D Contribution Graph 2026"/>
-  </p>
-</details>
-
-<details>
-  <summary><b>2025</b></summary>
-  <br/>
-  <p align="center">
-    <img src="https://ssr-contributions-svg.vercel.app/_/mayankshukla-dev?chart=3dbar&flatten=1&format=svg&dark=true&year=2025" width="100%" alt="3D Contribution Graph 2025"/>
-  </p>
-</details>
 
 ## 🏆 GitHub Trophies
 
