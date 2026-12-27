@@ -73,10 +73,10 @@
 
 <p align="center">
   <a href="https://github.com/MayankShukla-dev/EmployManagementSystem">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mayankshukla-dev&repo=EmployManagementSystem&theme=tokyonight&hide_border=true" alt="Employee Management System"/>
+    <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=mayankshukla-dev&repo=EmployManagementSystem&theme=tokyonight&hide_border=true" alt="Employee Management System"/>
   </a>
   <a href="https://github.com/MayankShukla-dev/BlogPage">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mayankshukla-dev&repo=BlogPage&theme=tokyonight&hide_border=true" alt="Blog Application"/>
+    <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=mayankshukla-dev&repo=BlogPage&theme=tokyonight&hide_border=true" alt="Blog Application"/>
   </a>
 </p>
 
@@ -85,8 +85,8 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mayankshukla-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankshukla-dev&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=mayankshukla-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=mayankshukla-dev&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 </p>
 
 ### 📦 Public Repositories
@@ -114,7 +114,7 @@
 ## 📈 Contribution Activity & Commit Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayankshukla-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayankshukla-dev&theme=tokyonight" width="100%" alt="Contribution Activity Graph"/>
 </p>
 
 ---
@@ -122,7 +122,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mayankshukla-dev&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10" alt="GitHub Trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=mayankshukla-dev&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10" alt="GitHub Trophies"/>
 </p>
 
 ---
