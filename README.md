@@ -138,7 +138,16 @@
 
 ---
 
-## 📈 Contribution Activity  Commit Graph
+
+## 📊 Contribution Activity Graph
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayankshukla-dev&theme=tokyonight" width="100%" alt="Contribution Activity Graph"/>
+</p>
+
+## 🧩 Commit Graph
+<p align="center">
+  <img src="https://ghchart.rshah.org/40c463/mayankshukla-dev" width="100%" alt="Commit Graph"/>
+</p>
 
 
 
