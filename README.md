@@ -71,22 +71,49 @@
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/MayankShukla-dev/EmployManagementSystem">
-    <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=mayankshukla-dev&repo=EmployManagementSystem&theme=tokyonight&hide_border=true" alt="Employee Management System"/>
-  </a>
-  <a href="https://github.com/MayankShukla-dev/BlogPage">
-    <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=mayankshukla-dev&repo=BlogPage&theme=tokyonight&hide_border=true" alt="Blog Application"/>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Employee Management System</h3>
+      <p align="center">
+        <a href="https://github.com/MayankShukla-dev/EmployeeManagementSystem">
+          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+        </a>
+      </p>
+      <p align="center">A web application for managing employee records and workflows.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">BlogPage</h3>
+      <p align="center">
+        <a href="https://github.com/MayankShukla-dev/BlogPage">
+          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+        </a>
+      </p>
+      <p align="center">A blog web application for creating and exploring posts with a modern UI.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Redux%20Toolkit-593D88?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/>
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=mayankshukla-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=mayankshukla-dev&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mayankshukla-dev&theme=tokyonight" height="180" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mayankshukla-dev&theme=tokyonight" height="180" alt="Top Languages by Repo"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mayankshukla-dev&theme=tokyonight" height="180" alt="Top Languages by Commit"/>
 </p>
 
 ### 📦 Public Repositories
@@ -114,7 +141,7 @@
 ## 📈 Contribution Activity & Commit Graph
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayankshukla-dev&theme=tokyonight" width="100%" alt="Contribution Activity Graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayankshukla-dev&theme=tokyonight" width="100%" alt="Contribution Profile Details"/>
 </p>
 
 ---
